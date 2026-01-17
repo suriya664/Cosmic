@@ -85,6 +85,28 @@ body {
     color: var(--accent-gold);
 }
 
+.logo-link {
+    color: white;
+    text-decoration: none;
+}
+
+.logo-mark {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+    font-size: 1.1rem;
+}
+
+.logo-text {
+    color: white;
+    white-space: nowrap;
+}
+
 .sidebar-toggle {
     background: none;
     border: none;
@@ -223,6 +245,7 @@ body {
     border-radius: 12px;
     margin-bottom: 1.5rem;
     box-shadow: var(--shadow);
+    flex-wrap: nowrap;
 }
 
 .mobile-menu-btn {
@@ -238,6 +261,26 @@ body {
 .mobile-title {
     margin: 0;
     font-weight: 700;
+}
+
+.mobile-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.mobile-logo .logo-mark {
+    background: var(--accent-purple);
+    color: white;
+}
+
+.mobile-logo .logo-text {
+    color: var(--text-primary);
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    white-space: nowrap;
 }
 
 /* ============================================
@@ -257,10 +300,19 @@ body {
     font-size: 2rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
+    line-height: 1.2;
+    word-break: normal;
+    hyphens: none;
 }
 
 .username {
-    color: var(--accent-gold);
+    color: #f6d365;
+}
+
+.welcome-phrase,
+.welcome-name {
+    white-space: nowrap;
+    display: inline-block;
 }
 
 .welcome-message {
@@ -883,6 +935,31 @@ body {
         justify-content: center;
         align-items: stretch;
     }
+
+    .welcome-section .row {
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .welcome-section .col-md-8 {
+        flex: 0 0 68%;
+        max-width: 68%;
+    }
+
+    .welcome-section .col-md-4 {
+        flex: 0 0 32%;
+        max-width: 32%;
+    }
+
+    .welcome-section .col-md-4 {
+        text-align: center;
+    }
+
+    .zodiac-badge {
+        justify-content: center;
+    }
     
     .container-fluid .row > [class*="col-"] {
         display: flex;
@@ -953,6 +1030,10 @@ body {
     
     .welcome-message {
         text-align: center;
+    }
+
+    .mobile-logo .logo-text {
+        font-size: 0.95rem;
     }
     
     .kpi-value {

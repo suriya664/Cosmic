@@ -321,6 +321,113 @@ img {
     filter: brightness(1.2);
 }
 
+/* ========== Auth Page Layout ========== */
+.auth-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 6rem 0 4rem;
+    z-index: 1;
+}
+
+.auth-shell {
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+.auth-aside {
+    background: linear-gradient(145deg, rgba(108, 92, 231, 0.35), rgba(15, 15, 15, 0.9));
+    padding: 2.5rem;
+    height: 100%;
+}
+
+.auth-logo {
+    text-decoration: none;
+}
+
+.auth-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    margin-bottom: 0.75rem;
+}
+
+.auth-subtitle {
+    margin-bottom: 2rem;
+}
+
+.auth-highlights {
+    display: grid;
+    gap: 1rem;
+}
+
+.auth-highlight {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.auth-highlight i {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+}
+
+.auth-main {
+    padding: 2.5rem;
+}
+
+.auth-tabs {
+    margin-bottom: 1.5rem;
+}
+
+.auth-tabs .nav-link {
+    padding: 0.6rem 1.2rem;
+}
+
+.auth-form .form-control {
+    padding: 0.6rem 0.9rem;
+}
+
+.auth-quick {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    height: 1px;
+    flex: 1;
+    background: var(--glass-border);
+}
+
+.auth-social {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
 /* ========== Navbar ========== */
 .navbar {
     padding: 0.75rem 0;
@@ -780,6 +887,10 @@ h1, h2, h3, h4, h5, h6 {
 .footer {
     margin-top: 5rem;
     border-top: 1px solid var(--glass-border);
+    position: relative;
+    z-index: 1;
+    display: block;
+    visibility: visible;
 }
 
 .footer-title {
@@ -1220,6 +1331,18 @@ em, i {
     
     .register-btn {
         padding: 0.4rem 0.8rem !important;
+    }
+
+    .auth-section {
+        padding: 5.5rem 0 3rem;
+    }
+
+    .auth-aside {
+        padding: 2rem;
+    }
+
+    .auth-main {
+        padding: 2rem;
     }
     
     /* Prevent word breaking in headings */
