@@ -334,6 +334,8 @@ img {
 .auth-shell {
     border-radius: 28px;
     overflow: hidden;
+    max-width: 980px;
+    margin: 0 auto;
 }
 
 .auth-aside {
@@ -381,6 +383,7 @@ img {
 
 .auth-main {
     padding: 2.5rem;
+    width: 100%;
 }
 
 .auth-tabs {
@@ -389,6 +392,40 @@ img {
 
 .auth-tabs .nav-link {
     padding: 0.6rem 1.2rem;
+}
+
+.auth-logo-inline {
+    text-decoration: none;
+}
+
+.auth-logo-inline .logo-icon {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--violet-blue);
+    border-radius: 12px;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 15px rgba(108, 92, 231, 0.4);
+}
+
+.auth-logo-inline .brand-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--violet-blue-light);
+}
+
+.auth-form .form-label {
+    display: block;
+    text-align: left;
+}
+
+.auth-form .form-check {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
 .auth-form .form-control {
