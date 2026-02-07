@@ -208,11 +208,11 @@ body {
     opacity: 1;
 }
 
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
     .sidebar {
         transform: translateX(-100%);
     }
-    
+
     .sidebar.active {
         transform: translateX(0);
     }
@@ -229,7 +229,7 @@ body {
     transition: margin-left 0.3s ease;
 }
 
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
     .main-content {
         margin-left: 0;
         padding: 1rem;
@@ -921,7 +921,7 @@ body {
     align-items: stretch;
 }
 
-.container-fluid .row > [class*="col-"] {
+.container-fluid .row>[class*="col-"] {
     display: flex;
 }
 
@@ -930,6 +930,7 @@ body {
    ============================================ */
 
 @media (max-width: 991px) {
+
     /* Tablet */
     .container-fluid .row {
         justify-content: center;
@@ -960,14 +961,14 @@ body {
     .zodiac-badge {
         justify-content: center;
     }
-    
-    .container-fluid .row > [class*="col-"] {
+
+    .container-fluid .row>[class*="col-"] {
         display: flex;
         justify-content: center;
         align-items: stretch;
         margin-bottom: 1rem;
     }
-    
+
     .kpi-card,
     .horoscope-card,
     .tool-card,
@@ -978,42 +979,42 @@ body {
         margin: 0 auto;
         height: 100%;
     }
-    
+
     .kpi-card {
         justify-content: center;
         text-align: center;
         min-height: 140px;
     }
-    
+
     .kpi-content {
         text-align: center;
     }
-    
+
     .horoscope-card {
         min-height: 250px;
     }
-    
+
     .tool-card {
         min-height: 200px;
     }
-    
+
     .chart-card {
         min-height: 300px;
     }
-    
+
     .panel-card {
         min-height: 350px;
     }
-    
+
     .table-responsive {
         overflow-x: scroll;
         -webkit-overflow-scrolling: touch;
     }
-    
+
     .table {
         min-width: 700px;
     }
-    
+
     .table thead th,
     .table tbody td {
         padding: 0.75rem 0.5rem;
@@ -1022,12 +1023,13 @@ body {
 }
 
 @media (max-width: 768px) {
+
     /* Mobile */
     .welcome-title {
         font-size: 1.5rem;
         text-align: center;
     }
-    
+
     .welcome-message {
         text-align: center;
     }
@@ -1035,35 +1037,35 @@ body {
     .mobile-logo .logo-text {
         font-size: 0.95rem;
     }
-    
+
     .kpi-value {
         font-size: 1.5rem;
     }
-    
+
     .main-content {
         padding: 1rem 0.5rem;
     }
-    
+
     .header-actions {
         flex-direction: column;
     }
-    
+
     .search-input {
         width: 100%;
     }
-    
+
     .container-fluid {
         padding-left: 0.5rem;
         padding-right: 0.5rem;
     }
-    
+
     .container-fluid .row {
         justify-content: center;
         align-items: stretch;
         margin: 0;
     }
-    
-    .container-fluid .row > [class*="col-"] {
+
+    .container-fluid .row>[class*="col-"] {
         display: flex;
         justify-content: center;
         align-items: stretch;
@@ -1071,7 +1073,7 @@ body {
         padding-left: 0.5rem;
         padding-right: 0.5rem;
     }
-    
+
     .table-responsive {
         overflow-x: scroll;
         -webkit-overflow-scrolling: touch;
@@ -1081,43 +1083,43 @@ body {
         margin: 0;
         padding: 0;
     }
-    
+
     .table {
         min-width: 600px;
         font-size: 0.85rem;
     }
-    
+
     .table thead th,
     .table tbody td {
         padding: 0.75rem 0.5rem;
         white-space: nowrap;
         font-size: 0.8rem;
     }
-    
+
     .table thead th {
         font-size: 0.75rem;
     }
-    
+
     .badge {
         font-size: 0.65rem;
         padding: 0.2rem 0.4rem;
     }
-    
+
     .table-card .card-header {
         flex-direction: column;
         gap: 1rem;
         align-items: flex-start;
     }
-    
+
     .table-card .card-header h5 {
         width: 100%;
         justify-content: flex-start;
     }
-    
+
     .header-actions {
         width: 100%;
     }
-    
+
     .kpi-card {
         flex-direction: column;
         text-align: center;
@@ -1125,11 +1127,11 @@ body {
         align-items: center;
         padding: 1.5rem 1rem;
     }
-    
+
     .kpi-icon {
         margin: 0 auto;
     }
-    
+
     .horoscope-card,
     .tool-card,
     .chart-card,
@@ -1138,18 +1140,18 @@ body {
         max-width: 100%;
         margin: 0 auto;
     }
-    
+
     .card-header {
         text-align: center;
         justify-content: center;
     }
-    
+
     .card-body {
         text-align: center;
         justify-content: center;
         align-items: center;
     }
-    
+
     .zodiac-badge {
         margin-top: 1rem;
         justify-content: center;
@@ -1161,34 +1163,34 @@ body {
         padding: 1.5rem;
         text-align: center;
     }
-    
+
     .welcome-section .row {
         flex-direction: column;
         align-items: center;
     }
-    
+
     .kpi-card {
         flex-direction: column;
         text-align: center;
         min-height: 160px;
     }
-    
+
     .kpi-icon {
         margin-bottom: 1rem;
     }
-    
+
     .profile-stats {
         gap: 0.75rem;
     }
-    
+
     .tool-card {
         min-height: 180px;
     }
-    
+
     .horoscope-card {
         min-height: 220px;
     }
-    
+
     .container-fluid {
         padding-left: 0.5rem;
         padding-right: 0.5rem;
@@ -1204,6 +1206,7 @@ body {
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -1239,4 +1242,3 @@ body {
 .sidebar-nav::-webkit-scrollbar-thumb:hover {
     background: rgba(255, 255, 255, 0.5);
 }
-

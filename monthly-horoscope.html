@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Monthly Horoscope - Cosmic Destiny</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@400;600;700;800&family=Lora:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@400;600;700;800&family=Lora:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -15,10 +18,12 @@
             max-width: 720px;
             margin: 0 auto 2rem;
         }
+
         .accordion-item.current-month {
             border-color: rgba(108, 92, 231, 0.5);
             box-shadow: 0 10px 30px rgba(108, 92, 231, 0.2);
         }
+
         .month-highlight {
             background: rgba(108, 92, 231, 0.1);
             border: 1px solid rgba(108, 92, 231, 0.3);
@@ -29,8 +34,9 @@
         }
     </style>
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg glass fixed-top">
+    <nav class="navbar navbar-expand-xl glass fixed-top">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="index.html">
                 <div class="logo-icon me-2"><span>✨</span></div>
@@ -43,10 +49,11 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link nav-btn" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link nav-btn" href="home2.html">Home 2</a></li>
-                    
+
                     <!-- Horoscopes Dropdown -->
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle active" href="#" id="horoscopesDropdown" role="button" data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="horoscopesDropdown" role="button"
+                            data-bs-toggle="dropdown">
                             Horoscopes
                         </a>
                         <ul class="dropdown-menu glass">
@@ -56,10 +63,11 @@
                             <li><a class="dropdown-item" href="yearly-horoscope.html">Yearly</a></li>
                         </ul>
                     </li>
-                    
+
                     <!-- Tools Dropdown -->
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="toolsDropdown" role="button" data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="toolsDropdown" role="button"
+                            data-bs-toggle="dropdown">
                             Tools
                         </a>
                         <ul class="dropdown-menu glass">
@@ -67,10 +75,11 @@
                             <li><a class="dropdown-item" href="tarot.html">Tarot</a></li>
                         </ul>
                     </li>
-                    
+
                     <!-- Explore Dropdown -->
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button"
+                            data-bs-toggle="dropdown">
                             Explore
                         </a>
                         <ul class="dropdown-menu glass">
@@ -79,11 +88,14 @@
                             <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
                         </ul>
                     </li>
-                    
+
                     <li class="nav-item"><a class="nav-link nav-btn" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="nav-link nav-btn" href="astrology-dashboard.html">Dashboard</a></li>
-                    <li class="nav-item"><button class="nav-link nav-btn theme-toggle-btn" id="themeToggleBtn" type="button" aria-label="Switch to light mode"><i class="bi bi-moon" id="themeToggleIcon"></i></button></li>
-                    <li class="nav-item"><a class="nav-link nav-btn register-btn" href="login.html#register">Register</a></li>
+                    <li class="nav-item"><button class="nav-link nav-btn theme-toggle-btn" id="themeToggleBtn"
+                            type="button" aria-label="Switch to light mode"><i class="bi bi-moon"
+                                id="themeToggleIcon"></i></button></li>
+                    <li class="nav-item"><a class="nav-link nav-btn register-btn"
+                            href="login.html#register">Register</a></li>
                 </ul>
             </div>
         </div>
@@ -99,7 +111,8 @@
             <div class="row">
                 <div class="col-lg-10 mx-auto">
                     <div class="card glass-card-strong p-4">
-                        <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+                        <div
+                            class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
                             <div>
                                 <h3 class="mb-1">Year at a Glance</h3>
                                 <p class="text-muted mb-0">Select a month to view the focus areas and key themes.</p>
@@ -110,25 +123,31 @@
                         <div class="accordion" id="monthlyAccordion">
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-jan">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-jan">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-jan">
                                         January — New Beginnings
                                     </button>
                                 </h2>
-                                <div id="collapse-jan" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-jan" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
-                                        <p>Set intentions, build routines, and align on priorities for the year ahead.</p>
-                                        <div class="text-muted">Focus: planning, health reset, stable relationships.</div>
+                                        <p>Set intentions, build routines, and align on priorities for the year ahead.
+                                        </p>
+                                        <div class="text-muted">Focus: planning, health reset, stable relationships.
+                                        </div>
                                     </div>
                                 </div>
                             </div>
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-feb">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-feb">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-feb">
                                         February — Relationships
                                     </button>
                                 </h2>
-                                <div id="collapse-feb" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-feb" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Strengthen bonds and communicate clearly. Collaboration brings wins.</p>
                                         <div class="text-muted">Focus: romance, partnerships, shared goals.</div>
@@ -138,36 +157,44 @@
 
                             <div class="accordion-item current-month">
                                 <h2 class="accordion-header" id="month-mar">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-mar" aria-expanded="true">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-mar" aria-expanded="true">
                                         March — Renewal & Growth
                                     </button>
                                 </h2>
-                                <div id="collapse-mar" class="accordion-collapse collapse show" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-mar" class="accordion-collapse collapse show"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
-                                        <p class="mb-3">Spring energy boosts momentum. Act on opportunities and refine your direction.</p>
+                                        <p class="mb-3">Spring energy boosts momentum. Act on opportunities and refine
+                                            your direction.</p>
                                         <div class="row g-3">
                                             <div class="col-md-6">
                                                 <div class="neo-card-inset p-3">
                                                     <h6><i class="bi bi-heart-fill text-accent me-2"></i>Love</h6>
-                                                    <p class="mb-0 text-muted">Clear communication brings deeper connection.</p>
+                                                    <p class="mb-0 text-muted">Clear communication brings deeper
+                                                        connection.</p>
                                                 </div>
                                             </div>
                                             <div class="col-md-6">
                                                 <div class="neo-card-inset p-3">
                                                     <h6><i class="bi bi-briefcase-fill text-accent me-2"></i>Career</h6>
-                                                    <p class="mb-0 text-muted">Present ideas and take the lead on new initiatives.</p>
+                                                    <p class="mb-0 text-muted">Present ideas and take the lead on new
+                                                        initiatives.</p>
                                                 </div>
                                             </div>
                                             <div class="col-md-6">
                                                 <div class="neo-card-inset p-3">
-                                                    <h6><i class="bi bi-heart-pulse-fill text-accent me-2"></i>Health</h6>
-                                                    <p class="mb-0 text-muted">Balance energy with consistent routines.</p>
+                                                    <h6><i class="bi bi-heart-pulse-fill text-accent me-2"></i>Health
+                                                    </h6>
+                                                    <p class="mb-0 text-muted">Balance energy with consistent routines.
+                                                    </p>
                                                 </div>
                                             </div>
                                             <div class="col-md-6">
                                                 <div class="neo-card-inset p-3">
                                                     <h6><i class="bi bi-star-fill text-accent me-2"></i>Key Dates</h6>
-                                                    <p class="mb-0 text-muted">15-20: high focus, 25: decisions, 30: closure.</p>
+                                                    <p class="mb-0 text-muted">15-20: high focus, 25: decisions, 30:
+                                                        closure.</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -177,11 +204,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-apr">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-apr">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-apr">
                                         April — Momentum
                                     </button>
                                 </h2>
-                                <div id="collapse-apr" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-apr" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Move quickly on plans. Confidence and visibility increase.</p>
                                         <div class="text-muted">Focus: leadership, productivity, bold choices.</div>
@@ -191,11 +220,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-may">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-may">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-may">
                                         May — Stability
                                     </button>
                                 </h2>
-                                <div id="collapse-may" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-may" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Steady progress. Invest in long-term goals and self-care.</p>
                                         <div class="text-muted">Focus: finances, routines, home life.</div>
@@ -205,11 +236,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-jun">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-jun">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-jun">
                                         June — Communication
                                     </button>
                                 </h2>
-                                <div id="collapse-jun" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-jun" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Conversations open doors. Share ideas and collaborate.</p>
                                         <div class="text-muted">Focus: networking, learning, travel.</div>
@@ -219,11 +252,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-jul">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-jul">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-jul">
                                         July — Emotional Clarity
                                     </button>
                                 </h2>
-                                <div id="collapse-jul" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-jul" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Reflect on priorities and protect your energy.</p>
                                         <div class="text-muted">Focus: wellbeing, family, boundaries.</div>
@@ -233,11 +268,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-aug">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-aug">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-aug">
                                         August — Visibility
                                     </button>
                                 </h2>
-                                <div id="collapse-aug" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-aug" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Showcase your strengths. Creativity brings recognition.</p>
                                         <div class="text-muted">Focus: leadership, creativity, confidence.</div>
@@ -247,11 +284,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-sep">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-sep">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-sep">
                                         September — Refinement
                                     </button>
                                 </h2>
-                                <div id="collapse-sep" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-sep" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Improve systems and finalize important decisions.</p>
                                         <div class="text-muted">Focus: organization, detail, results.</div>
@@ -261,11 +300,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-oct">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-oct">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-oct">
                                         October — Balance
                                     </button>
                                 </h2>
-                                <div id="collapse-oct" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-oct" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Partnerships and harmony are highlighted.</p>
                                         <div class="text-muted">Focus: collaboration, diplomacy, alignment.</div>
@@ -275,11 +316,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-nov">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-nov">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-nov">
                                         November — Transformation
                                     </button>
                                 </h2>
-                                <div id="collapse-nov" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-nov" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Let go of what no longer serves you. Deep growth follows.</p>
                                         <div class="text-muted">Focus: renewal, reflection, bold change.</div>
@@ -289,11 +332,13 @@
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="month-dec">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-dec">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-dec">
                                         December — Closure
                                     </button>
                                 </h2>
-                                <div id="collapse-dec" class="accordion-collapse collapse" data-bs-parent="#monthlyAccordion">
+                                <div id="collapse-dec" class="accordion-collapse collapse"
+                                    data-bs-parent="#monthlyAccordion">
                                     <div class="accordion-body">
                                         <p>Celebrate wins and plan the next cycle.</p>
                                         <div class="text-muted">Focus: gratitude, rest, new intentions.</div>
@@ -312,13 +357,15 @@
         <div class="container py-5">
             <div class="row g-4">
                 <div class="col-md-6 col-lg-3">
-                    <a href="index.html" class="navbar-brand d-flex align-items-center mb-3" style="text-decoration: none;">
+                    <a href="index.html" class="navbar-brand d-flex align-items-center mb-3"
+                        style="text-decoration: none;">
                         <div class="logo-icon me-2">
                             <span>✨</span>
                         </div>
                         <span class="brand-text">Cosmic Destiny</span>
                     </a>
-                    <p class="text-muted small">Discover your cosmic destiny with premium astrology insights, horoscopes, and mystical guidance.</p>
+                    <p class="text-muted small">Discover your cosmic destiny with premium astrology insights,
+                        horoscopes, and mystical guidance.</p>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <h5 class="footer-title">Quick Links</h5>
@@ -342,7 +389,8 @@
                 <div class="col-md-6 col-lg-3">
                     <h5 class="footer-title">Connect</h5>
                     <ul class="list-unstyled text-muted small">
-                        <li>Email: <a href="mailto:info@cosmicdestiny.com" class="footer-link">info@cosmicdestiny.com</a></li>
+                        <li>Email: <a href="mailto:info@cosmicdestiny.com"
+                                class="footer-link">info@cosmicdestiny.com</a></li>
                         <li>Phone: <a href="tel:+1234567890" class="footer-link">+1 (234) 567-890</a></li>
                     </ul>
                     <div class="social-icons mt-3">
@@ -355,7 +403,9 @@
             </div>
             <hr class="my-4 border-secondary">
             <div class="text-center text-muted small">
-                <p>&copy; <span id="currentYearFooter"></span> Cosmic Destiny. All rights reserved. | <a href="#" class="footer-link">Privacy Policy</a> | <a href="#" class="footer-link">Terms of Service</a></p>
+                <p>&copy; <span id="currentYearFooter"></span> Cosmic Destiny. All rights reserved. | <a href="#"
+                        class="footer-link">Privacy Policy</a> | <a href="#" class="footer-link">Terms of Service</a>
+                </p>
             </div>
         </div>
     </footer>
@@ -368,7 +418,5 @@
         document.getElementById('currentYearFooter').textContent = new Date().getFullYear();
     </script>
 </body>
+
 </html>
-
-
-
